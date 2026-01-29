@@ -1,0 +1,84 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "user_input",
+        "type": "Input",
+        "label": "Chat Input",
+        "nodeCategory": "input",
+        "position": { "x": 100, "y": 200 }
+      },
+      {
+        "id": "dropbox_assistant",
+        "type": "Agent",
+        "label": "Dropbox Assistant Agent",
+        "nodeCategory": "agent",
+        "position": { "x": 400, "y": 200 },
+        "data": {
+          "agent_id": "697b4e59814f1038c0988834",
+          "agent_name": "Dropbox Assistant Agent",
+          "agent_type": "single",
+          "model": "gpt-4.1",
+          "provider": "OpenAI",
+          "temperature": 0.3,
+          "top_p": 1
+        }
+      },
+      {
+        "id": "response_output",
+        "type": "Output",
+        "label": "Response",
+        "nodeCategory": "end",
+        "position": { "x": 700, "y": 200 }
+      }
+    ],
+    "edges": [
+      {
+        "source": "user_input",
+        "target": "dropbox_assistant"
+      },
+      {
+        "source": "dropbox_assistant",
+        "target": "response_output"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "697b4e59814f1038c0988834",
+      "name": "Dropbox Assistant Agent",
+      "type": "single",
+      "description": "Interprets natural language commands to search files, read content, create/delete/move files and folders, upload files, and manage Dropbox storage. Provides conversational responses with file details and action confirmations.",
+      "role": "Dropbox File Management Assistant",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.3,
+      "top_p": 1,
+      "tools": ["dropbox"],
+      "integrations": [
+        {
+          "tool_name": "dropbox",
+          "tool_source": "composio",
+          "actions": [
+            "DROPBOX_SEARCH_FILE_OR_FOLDER",
+            "DROPBOX_LIST_FILES_IN_FOLDER",
+            "DROPBOX_LIST_FOLDERS",
+            "DROPBOX_READ_FILE",
+            "DROPBOX_CREATE_FOLDER",
+            "DROPBOX_DELETE_FILE_OR_FOLDER",
+            "DROPBOX_MOVE_FILE_OR_FOLDER",
+            "DROPBOX_UPLOAD_FILE",
+            "DROPBOX_GET_ABOUT_ME"
+          ]
+        }
+      ],
+      "response_schema_file": "response_schemas/dropbox_assistant_agent_response.json"
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-01-29T00:00:00Z",
+    "updated_at": "2026-01-29T00:00:00Z",
+    "total_agents": 1,
+    "workflow_type": "single_agent"
+  }
+}

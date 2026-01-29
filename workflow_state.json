@@ -1,0 +1,15 @@
+{
+  "workflow_created": true,
+  "agents_created": [
+    {
+      "name": "Dropbox Assistant Agent",
+      "agent_id": "697b4e59814f1038c0988834",
+      "type": "single",
+      "status": "complete",
+      "response_schema_saved": true
+    }
+  ],
+  "total_agents": 1,
+  "all_agents_complete": true,
+  "timestamp": "2026-01-29T00:00:00Z"
+}

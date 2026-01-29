@@ -1,0 +1,26 @@
+{
+  "agent_name": "Dropbox Assistant Agent",
+  "agent_id": "697b4e59814f1038c0988834",
+  "test_message": "Show me the files in my Dropbox root folder",
+  "expected_purpose": "Interprets natural language commands to search files, read content, create/delete/move files and folders, upload files, and manage Dropbox storage",
+  "timestamp": "2026-01-29T12:11:54.919495",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "action_performed": "list files in Dropbox root folder",
+      "details": {
+        "files": [],
+        "folders": [],
+        "message": "There was an error retrieving the list of files in your Dropbox root folder. The tool required to perform this action could not be found or is currently unavailable."
+      },
+      "summary": "Unable to list files in your Dropbox root folder due to a tool error."
+    },
+    "metadata": {
+      "agent_name": "Dropbox Assistant Agent",
+      "timestamp": "2023-06-14T08:36:51Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"action_performed\": \"list files in Dropbox root folder\",\n    \"details\": {\n      \"files\": [],\n      \"folders\": [],\n      \"message\": \"There was an error retrieving the list of files in your Dropbox root folder. The tool required to perform this action could not be found or is currently unavailable.\"\n    },\n    \"summary\": \"Unable to list files in your Dropbox root folder due to a tool error.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Dropbox Assistant Agent\",\n    \"timestamp\": \"2023-06-14T08:36:51Z\"\n  }\n}"
+}

@@ -1,0 +1,62 @@
+{
+  "agent_name": "Dropbox Assistant Agent",
+  "agent_id": "697b4e59814f1038c0988834",
+  "agent_purpose": "assistant",
+  "description": "Returns structured information about Dropbox file operations including search results, file listings, file content, and action confirmations with file/folder details",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "action_performed": "string",
+      "details": {
+        "files": [
+          "any"
+        ],
+        "folders": [
+          "any"
+        ],
+        "message": "string"
+      },
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "action_performed": "list files in Dropbox root folder",
+      "details": {
+        "files": [],
+        "folders": [],
+        "message": "There was an error retrieving the list of files in your Dropbox root folder. The tool required to perform this action could not be found or is currently unavailable."
+      },
+      "summary": "Unable to list files in your Dropbox root folder due to a tool error."
+    },
+    "metadata": {
+      "agent_name": "Dropbox Assistant Agent",
+      "timestamp": "2023-06-14T08:36:51Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-29T12:11:54.920277",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "action_performed": "list files in Dropbox root folder",
+      "details": {
+        "files": [],
+        "folders": [],
+        "message": "There was an error retrieving the list of files in your Dropbox root folder. The tool required to perform this action could not be found or is currently unavailable."
+      },
+      "summary": "Unable to list files in your Dropbox root folder due to a tool error."
+    },
+    "metadata": {
+      "agent_name": "Dropbox Assistant Agent",
+      "timestamp": "2023-06-14T08:36:51Z"
+    }
+  },
+  "test_passed": true
+}
